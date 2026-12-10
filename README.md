@@ -1,8 +1,7 @@
 # StudySprint – Responsive Landing Page (Figma)
 
 **Course:** IPS – UI/UX using Figma
-**Student:** <your name> | **Roll no.:** <roll no.>
-**Figma file:** https://www.figma.com/design/cHUasxscY8RWnCCXnLCsYZ  *(set sharing to "Anyone with the link can view")*
+**Figma file:** https://www.figma.com/design/cHUasxscY8RWnCCXnLCsYZ  
 
 ## 1. Product & Target Audience
 **StudySprint** is a fictional study-planning platform that turns a syllabus into simple daily study sprints.
@@ -73,4 +72,3 @@ Shadow/Card – soft drop shadow used on feature cards and the app mockup.
 
 ## 7. Submission
 - Figma link: https://www.figma.com/design/cHUasxscY8RWnCCXnLCsYZ
-- Screenshots in `/screenshots` (desktop.png, mobile.png)
